@@ -4,10 +4,6 @@ A containerized job-processing application deployed on AWS EC2 using Docker Comp
 
 The application allows users to submit background jobs through a web interface. Jobs are queued using Redis and BullMQ, processed by a dedicated Node.js worker, and their results are stored in PostgreSQL.
 
-## Live Deployment
-
-- **Application:** http://app.vegah-dr.indevs.in/
-- **GitHub Repository:** https://github.com/Prabhas55/vegah-devops-cloud-assessment
 - **Cloud Provider:** AWS EC2
 - **Container Registry:** GitHub Container Registry (GHCR)
 
