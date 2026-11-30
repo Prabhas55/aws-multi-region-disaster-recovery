@@ -11,7 +11,7 @@ while true; do
   ip=""; [ -n "$DNS" ] && ip=$(dig +short "$DNS" | head -1)
   if [ "$code" = "200" ]; then
     if [ -n "$down_at" ]; then
-      printf '%s UP   (%s) %s\n>>> MEASURED RTO: %.1f seconds\n' "$(date +%T)" "$code" "$ip" "$(echo "$now - $down_at" | bc)"
+      printf '%s UP   (%s) %s\n>>> MEASURED RTO: %.1f seconds\n' "$(date +%T)" "$code" "$ip" "$(awk -v a="$now" -v b="$down_at" 'BEGIN{print a-b}')"
       down_at=""
     else
       printf '%s UP   (%s) %s\n' "$(date +%T)" "$code" "$ip"
