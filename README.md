@@ -147,9 +147,9 @@ For AWS deployment:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Prabhas55/vegah-devops-cloud-assessment.git
+git clone https://github.com/Prabhas55/aws-multi-region-disaster-recovery.git
 
-cd vegah-devops-cloud-assessment
+cd aws-multi-region-disaster-recovery
 ```
 
 ### 2. Configure environment variables
@@ -305,9 +305,9 @@ docker compose version
 ### 4. Clone the repository
 
 ```bash
-git clone https://github.com/Prabhas55/vegah-devops-cloud-assessment.git
+git clone https://github.com/Prabhas55/aws-multi-region-disaster-recovery.git
 
-cd vegah-devops-cloud-assessment
+cd aws-multi-region-disaster-recovery
 ```
 
 ### 5. Configure the environment
@@ -482,10 +482,8 @@ The named PostgreSQL volume is retained when using `docker compose down`. Avoid 
 - Add automated backups for PostgreSQL.
 - Consider AWS Systems Manager Session Manager for administrative access.
 
-## Assessment Deliverables
 
-- **GitHub Repository:** https://github.com/Prabhas55/vegah-devops-cloud-assessment
-- **Live Application:** http://app.vegah-dr.indevs.in/
+- **GitHub Repository:** https://github.com/Prabhas55/aws-multi-region-disaster-recovery
 - **Cloud Platform:** AWS EC2
 - **CI/CD:** GitHub Actions
 - **Container Registry:** GitHub Container Registry
@@ -506,6 +504,5 @@ Cross-region DR for the whole stack: PostgreSQL streaming replication, Redis rep
 |---|---|
 | [docs/DR.md](docs/DR.md) | Architecture, RTO/RPO, security, limitations |
 | [docs/RUNBOOK.md](docs/RUNBOOK.md) | Setup, disaster drill, failover, failback, troubleshooting |
-| [docs/SUBMISSION.md](docs/SUBMISSION.md) | Video script and submission email template |
 | [terraform/](terraform/) | DR infrastructure as code |
 | [scripts/](scripts/) | Failover, failback, verification, RTO measurement |
