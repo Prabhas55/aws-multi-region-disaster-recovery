@@ -24,7 +24,7 @@ dc --profile app pull frontend backend worker nginx || log "WARN: pull failed (d
 
 if [ -n "${BACKUP_BUCKET:-}" ]; then
   CRON="0 * * * * cd ${REPO_DIR} && ./scripts/backup-to-s3.sh >> ${REPO_DIR}/.dr-state/backup.log 2>&1"
-  ( crontab -l 2>/dev/null | grep -v backup-to-s3.sh; echo "$CRON" ) | crontab -
+  { crontab -l 2>/dev/null | grep -v backup-to-s3.sh || true; echo "$CRON"; } | crontab -
   log "Hourly S3 backup cron installed"
 fi
 
