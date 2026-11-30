@@ -24,13 +24,13 @@ variable "primary_sg_id" {
 variable "repo_url" {
   description = "Git repository cloned onto the DR host"
   type        = string
-  default     = "https://github.com/Prabhas55/vegah-devops-cloud-assessment.git"
+  default     = "https://github.com/Prabhas55/aws-multi-region-disaster-recovery.git"
 }
 
 variable "repo_branch" {
   description = "Git branch to deploy on the DR host"
   type        = string
-  default     = "assessment-2-dr"
+  default     = "main"
 }
 
 variable "admin_cidr" {
